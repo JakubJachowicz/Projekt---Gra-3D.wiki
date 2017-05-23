@@ -1,4 +1,5 @@
 Plan na tydzień 3: 
+
    •	Połączenie projektów menu, sceny i skryptów kulki
 
    •	Grywalna wersja 
